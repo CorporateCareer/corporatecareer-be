@@ -136,11 +136,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://corporatecareer.be/vacatures/oliver-wyman-senior-manager.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://corporatecareer.be/vacatures/bcg-visiting-associate-internship-2027-belgium.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -216,6 +211,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://corporatecareer.be/vacatures/pwc-transfer-pricing-senior-expert.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://corporatecareer.be/vacatures/deloitte-senior-consultant-manager-treasury-advisory.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -277,6 +277,11 @@
   </url>
   <url>
     <loc>https://corporatecareer.be/vacatures/roland-berger-senior-consultant-project-manager-transaction-en-investo.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://corporatecareer.be/vacatures/hogan-lovells-associate-corporate-en-finance.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
